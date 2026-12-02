@@ -1,8 +1,8 @@
 # Emberline — cbBTC 24-hour race bot
 
-![make.fun](https://make.fun/badge/btc-race-24h-20261201-1800.svg)
-![rank](https://make.fun/badge/btc-race-24h-20261201-1800/uzytry/btc-race-24h-20261201-1800-entry/rank.svg)
-![reward](https://make.fun/badge/btc-race-24h-20261201-1800/uzytry/btc-race-24h-20261201-1800-entry/reward.svg)
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/uzytry/btc-race-24h-20261201-1800-entry/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/uzytry/btc-race-24h-20261201-1800-entry/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 A deterministic trading bot for the make.fun `btc-race-24h-20261201-1800`
 competition: it trades Coinbase Wrapped BTC (cbBTC) against USDC on
